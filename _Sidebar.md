@@ -1,0 +1,12 @@
+# 10 Trends in City Gov API Discoverability
+
+Metadata
+Directory Listings
+Developer Portal
+APIs on Open Data Platforms
+Social Media
+Hackathons, Accelerators and Developer Summits
+Case Studies/Storytelling
+Biz-focused Portals
+IFTTT Integrations
+Web Tools 
