@@ -1,6 +1,6 @@
 # 10 Trends in City Gov API Discoverability
 
-* Metadata
+* [Metadata](https://github.com/mgboydcom/City-API-Discoverability/wiki/Metadata)
 * Directory Listings
 * Developer Portal
 * APIs on Open Data Platforms
