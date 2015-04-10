@@ -9,4 +9,4 @@
 * Case Studies/Storytelling
 * Biz-focused Portals
 * IFTTT Integrations
-* Web Tools 
+* [Web Tools](https://github.com/mgboydcom/City-API-Discoverability/wiki/Web-Tools) 
