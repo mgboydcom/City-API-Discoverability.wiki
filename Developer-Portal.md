@@ -1,4 +1,4 @@
-A developer portal is a hub for sharing details about an API with potential developers and can include:
+A **developer portal** is a hub for sharing details about an API with potential developers and can include:
 - API documentation
 - API status
 - Terms of Use/License
@@ -7,6 +7,8 @@ A developer portal is a hub for sharing details about an API with potential deve
 - Sandbox environment
 - Access to open source code of other projects/tools built with the API.
 
-Emerging trend in US is to have the developer portal be a github site:
+## Resources
+An emerging trend in the U.S. is for APIs to have their developer portal be a GitHub site: [How to set up a new GitHub account](https://github.com/)
 
-[Open Source WordPress theme](http://govpress.co/)
+
+GovPress: [Open Source WordPress theme](http://govpress.co/)
