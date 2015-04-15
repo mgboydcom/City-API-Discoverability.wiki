@@ -1,5 +1,7 @@
-Hackathons
-UPS Singapore
+## Hackathons
+Examples: 
+* [Eindhoven](http://openeindhoven.nl/living-data-hackathon/)
+
 
 Accelerators
 Portland
