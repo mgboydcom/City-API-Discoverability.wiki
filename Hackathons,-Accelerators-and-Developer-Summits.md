@@ -8,10 +8,10 @@ Examples:
 * [GovCivicHack](https://18f.gsa.gov/2015/04/02/govtechhack-hacking-for-civic-improvement/)
 
 
-Accelerators
-Portland
-Fiware
+## Accelerators
+* Portland
+* FIWARE
 
-Dev Summits
-Smart City Hack
+## Developer Summits
+* Smart City Hack
 * [myAmerica](http://openglobe.github.io/myamerica-devsummit/)
