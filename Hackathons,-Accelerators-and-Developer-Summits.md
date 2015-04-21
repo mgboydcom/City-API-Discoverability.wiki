@@ -14,4 +14,4 @@ Fiware
 
 Dev Summits
 Smart City Hack
-myAmerica
+* [myAmerica](http://openglobe.github.io/myamerica-devsummit/)
