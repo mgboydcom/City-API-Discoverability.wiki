@@ -12,5 +12,5 @@ A **developer portal** is a hub for sharing details about an API with potential 
 
 
 2. GovPress: A free, open source government website theme for WordPress
-* [Open Source WordPress theme](http://govpress.co/)
-* Theme available as zip download on [WordPress](https://wordpress.org/themes/govpress/)
+- [Open Source WordPress theme](http://govpress.co/)
+- Theme available as zip download on [WordPress](https://wordpress.org/themes/govpress/)
