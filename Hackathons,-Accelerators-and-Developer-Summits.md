@@ -15,3 +15,6 @@ Examples:
 ## Developer Summits
 * Smart City Hack
 * [myAmerica](http://openglobe.github.io/myamerica-devsummit/)
+
+## Code Fellowships
+* [Amsterdam currently offering Code for the Netherlands fellowships] (http://www.amsterdamopendata.nl/web/guest/-/code-for-nl-zoekt-fellows?redirect=http%3A%2F%2Fwww.amsterdamopendata.nl%2Fweb%2Fguest%2Fover-open-data%3Fp_p_id%3D101_INSTANCE_wc5r5b1rZu95%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-2%26p_p_col_count%3D2)
