@@ -12,6 +12,8 @@ A **developer portal** is a hub for sharing details about an API with potential 
 ###API Evangelist Dev Hub Portal Template
 Kin Lane has created an extensive portal template that national Government departments could use to publish their APIs. This could make an excellent base template for city authorities as well. [Dev Hub Portal Template](http://kinlane.github.io/dev-hub/index.html)
 
+Kin also outlines his [minimum viable API footprint](http://apievangelist.com/2015/04/10/my-minimum-viable-api-footprint-definition/) that he sees as being needed to build a successful API program for private businesses, which is very similar to one that could be employed by city governments.
+
 ###GitHub account as Developer Portal
 An emerging trend in the U.S. is for APIs to have their developer portal be a GitHub site: [How to set up a new GitHub account](https://github.com/)
 
