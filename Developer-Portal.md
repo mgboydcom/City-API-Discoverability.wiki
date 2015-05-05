@@ -17,6 +17,8 @@ Kin also outlines his [minimum viable API footprint](http://apievangelist.com/20
 ###GitHub account as Developer Portal
 An emerging trend in the U.S. is for APIs to have their developer portal be a GitHub site: [How to set up a new GitHub account](https://github.com/)
 
+Some government agencies are building a dev portal on GitHub and using [Slate](https://github.com/tripit/slate) as their API documentation template.
+
 
 ###GovPress: A free, open source government website theme for WordPress
 * [Open Source WordPress theme](http://govpress.co/)
