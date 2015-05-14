@@ -6,6 +6,7 @@
 Examples: 
 * [Eindhoven](http://openeindhoven.nl/living-data-hackathon/)
 * [GovCivicHack](https://18f.gsa.gov/2015/04/02/govtechhack-hacking-for-civic-improvement/)
+* [OpenFDA Challenge](https://open.fda.gov/update/an-open-challenge-to-tap-public-data/)
 
 
 ## Accelerators
