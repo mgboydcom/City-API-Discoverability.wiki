@@ -9,5 +9,5 @@
 * [Hackathons, Accelerators and Developer Summits](https://github.com/mgboydcom/City-API-Discoverability/wiki/Hackathons,-Accelerators-and-Developer-Summits)
 * [Case Studies/Storytelling](https://github.com/mgboydcom/City-API-Discoverability/wiki/Case-Studies-Storytelling)
 * [Biz-focused Portals](https://github.com/mgboydcom/City-API-Discoverability/wiki/Biz-focused-Portals)
-* [Citizen Developer Tools](https://github.com/mgboydcom/City-API-Discoverability/wiki/Citizen-Developer-Integrations)
+* [Citizen Developer Tools](https://github.com/mgboydcom/City-API-Discoverability/wiki/Citizen-Developer-Tools)
 * Predictive Analytics
