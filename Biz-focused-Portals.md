@@ -1,3 +1,8 @@
+Cities can create a single portal for business to inform them of the city's API strategy, what APIs are available that enable local businesses to automate administrative processes with city government, or that provide a central register of all the city's APIs.
+
+If following standard industry convention, cities would create a subdomain developer.[nameofcity].gov[.suffix] as their developer portal subdomain.
+
+* [City of New York developer portal]( https://developer.cityofnewyork.us/)
 * NZ
 * Industry consultation processes:
 
