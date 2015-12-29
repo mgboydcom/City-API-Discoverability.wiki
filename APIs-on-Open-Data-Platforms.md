@@ -3,6 +3,9 @@
 [CKAN](http://ckan.org)
 [NuCivic open source open data portal](http://nucivic.com/data/enterprise)
 
+* [List of international Data Portals](http://dataportals.org/)
+
+
 ## Subscription-based
 [Socrata](http://socrata.com)
 
