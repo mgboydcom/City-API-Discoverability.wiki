@@ -1,3 +1,11 @@
+Cities sometimes run hackathons to encourage the use of city-level data and APIs. These often occur over the weekend of key dates such as the National Day of Civic Hacking, or are associated with a launch of a data portal or an activity run in partnership with a local data-focused/civic hacking NGO.
+
+Challenges are more longer term offers to involve startups, businesses and NGOs in creating a tech solution to solve an identified issue. They may run for a month or several months and solicit more sophisticated/fully developed responses that could be funded.
+
+Accelerators are funding pools and grants that are provided to startups or businesses to help them to activate a proof of concept idea, often implemented as part of a local economic development strategy.
+
+Developer summits are weekend or other time period events aimed at introducing developers to a city's tech tools and assets and to work with interested parties through training sessions, idea workshops and mini-hackathons to gain feedback and see what devs need to make use of the city's published API tools.
+
 ## Hackathons
 
 * [How to welcome new coders to a civic hackathon](https://18f.gsa.gov/2015/04/03/how-to-welcome-new-coders-to-a-civic-hackathon/)
