@@ -1,3 +1,5 @@
+APIs may also be listed on a city's open data portal. These can be either APIs specifically created by the city to make a dataset machine-readable and available to developers, or may be a function of the portal platform which enables some transformation of all datasets on the portal to be available as APIs.
+
 ## Open source
 
 [CKAN](http://ckan.org)
