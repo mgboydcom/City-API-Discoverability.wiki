@@ -1,3 +1,5 @@
+Standardization helps enable discoverability because it allows APIs for one city location to be scalable/reproducible in another city more easily. 
+
 * [CitySDK in US](http://uscensusbureau.github.io/citysdk/index.html)
 * [CitySDK in Europe](http://www.citysdk.eu/)
 * Open Decisions API project from Finland
