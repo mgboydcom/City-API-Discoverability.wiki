@@ -1,4 +1,4 @@
-## Journey Stage 4: Citizen Developer tools
+## Journey Stage 10: Citizen Developer tools
 
 > **Citizen developer tools and integrations** enable non-developers to make use of APIs directly without requiring any coding experience.
 
