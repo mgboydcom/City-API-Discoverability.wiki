@@ -12,7 +12,7 @@
 ###Forms-creators
 
 ###API Description formats
-See also: Journey Stage 1 - Metadata
+See also: [Journey Stage 1 - Metadata](https://github.com/mgboydcom/City-API-Discoverability/wiki/Metadata)
 
 ###Text mining
 
