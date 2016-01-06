@@ -10,4 +10,5 @@
 * [Case Studies/Storytelling](https://github.com/mgboydcom/City-API-Discoverability/wiki/Case-Studies-Storytelling)
 * [Biz-focused Portals](https://github.com/mgboydcom/City-API-Discoverability/wiki/Biz-focused-Portals)
 * [Citizen Developer Tools](https://github.com/mgboydcom/City-API-Discoverability/wiki/Citizen-Developer-Tools)
-* Predictive Analytics
+* [Predictive Analytics](https://github.com/mgboydcom/City-API-Discoverability/wiki/Predictive-Analytics)
+* [Service Discovery Tools](https://github.com/mgboydcom/City-API-Discoverability/wiki/Service-Discovery)
