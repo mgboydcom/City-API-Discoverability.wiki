@@ -8,7 +8,7 @@
 ***
 ## Tools available
 * [ProgrammableWeb](http://www.programmableweb.com/category/cities)
-*[APIs.io](http://apis.io/)
+* [APIs.io](http://apis.io/)
 * [Mashape](https://market.mashape.com/explore)
 * Potentially [SDKs.io](https://sdks.io/) will generate SDKs based on the API if there is a best practice API description included with the API
 * [API Changelog](https://www.apichangelog.com/browse)
