@@ -1,4 +1,6 @@
-A **developer portal** is a hub for sharing details about an API with potential developers and can include:
+## Journey Stage 4: Developer portals
+
+> A **developer portal** is a hub for sharing details about an API with potential developers and can include:
 - API documentation
 - API status
 - Terms of Use/License
@@ -7,7 +9,12 @@ A **developer portal** is a hub for sharing details about an API with potential 
 - Sandbox environment
 - Access to open source code of other projects/tools built with the API.
 
-## Resources
+***
+
+## About this Journey Stage
+
+***
+## Tools available
 
 ###API Evangelist Dev Hub Portal Template
 Kin Lane has created an extensive portal template that national Government departments could use to publish their APIs. This could make an excellent base template for city authorities as well. [Dev Hub Portal Template](http://kinlane.github.io/dev-hub/index.html)
@@ -23,3 +30,14 @@ Some government agencies are building a dev portal on GitHub and using [Slate](h
 ###GovPress: A free, open source government website theme for WordPress
 * [Open Source WordPress theme](http://govpress.co/)
 * Theme available as zip download on [WordPress](https://wordpress.org/themes/govpress/)
+
+***
+
+## Resources to find out more
+
+In [How Smart Cities are Promoting API Usage](http://www.programmableweb.com/news/how-smart-cities-are-promoting-api-usage/analysis/2015/05/04), i look at 4 international examples of how cities are using developer portals and other techniques to encourage developers to use their APIs.
+***
+
+## Cities using Developer Portals
+
+- [New York City](https://developer.cityofnewyork.us/)
