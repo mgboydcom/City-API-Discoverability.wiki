@@ -22,7 +22,7 @@ City APIs can include a Swagger, RAML, API Blueprint or other API description fo
 
 ## Tools available
 
-
+Code for America has released a [civics.json metadata standard (in beta)](https://github.com/BetaNYC/civic.json) aimed at helping civic technology projects be found in their searchable database. Projects that are built using a city's APIs could use this metadata format to make their solution more accessible/searchable.
 
 ***
 
