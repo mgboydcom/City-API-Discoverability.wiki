@@ -1,7 +1,8 @@
-# 12 Trends in City Gov API Discoverability
+# 13 Trends in City Gov API Discoverability
 
 * [Metadata](https://github.com/mgboydcom/City-API-Discoverability/wiki/Metadata)
 * [Standardization](https://github.com/mgboydcom/City-API-Discoverability/wiki/Standardization)
+* [Search Engine Optimization](https://github.com/mgboydcom/City-API-Discoverability/wiki/Search-Engine-Optimization)
 * [Directory Listings](https://github.com/mgboydcom/City-API-Discoverability/wiki/Directory-Listings)
 * [Developer Portal](https://github.com/mgboydcom/City-API-Discoverability/wiki/Developer-Portal)
 * [APIs on Open Data Platforms](https://github.com/mgboydcom/City-API-Discoverability/wiki/APIs-on-Open-Data-Platforms)
