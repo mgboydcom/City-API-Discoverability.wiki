@@ -1,4 +1,4 @@
-# 13 Trends in City Gov API Discoverability
+# 13 Trends in Government API Discoverability
 
 * [Metadata](https://github.com/mgboydcom/City-API-Discoverability/wiki/Metadata)
 * [Standardization](https://github.com/mgboydcom/City-API-Discoverability/wiki/Standardization)
